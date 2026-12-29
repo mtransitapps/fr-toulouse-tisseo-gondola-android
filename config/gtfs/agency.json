@@ -1,8 +1,14 @@
 {
     "target_route_type_id": 6,
+    "other_known_route_type_ids": [
+        0,
+        1,
+        3
+    ],
+    "other_known_route_type_ids_comment": "Tram, Bus & Subway agency module(s) released",
     "agency_id_cleanup_regex": "^network:",
-    "default_color": "E5056E",
-    "default_color_comment": "PINK (from website CSS)",
+    "default_color": "E5007D",
+    "default_color_comment": "PINK (from official Tisséo corporate magenta/pink)",
     "default_color_enabled": true,
     "default_strings_cleaner_enabled": true,
     "ignore_upper_case_words": []
